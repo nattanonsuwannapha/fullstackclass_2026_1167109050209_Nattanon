@@ -1,0 +1,113 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: "Sarabun", "Segoe UI", Tahoma, sans-serif;
+    background: #eef3f8;
+    color: #222;
+    line-height: 1.7;
+}
+
+.navbar {
+    background: #1f4e79;
+    padding: 12px 20px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+}
+.navbar a:hover, .navbar a.active { background: #2f75b5; }
+
+.hero {
+    background: linear-gradient(135deg, #2f75b5, #a7d6f6);
+    text-align: center;
+    padding: 40px 20px;
+    color: #fff;
+}
+.avatar {
+    width: 140px; height: 140px;
+    border-radius: 50%;
+    border: 4px solid #fff;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+.subtitle { opacity: 0.95; }
+
+.container {
+    max-width: 800px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+.card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+.card h2 {
+    color: #2c72b3;
+    border-bottom: 2px solid #a7d6f6;
+    padding-bottom: 6px;
+    margin-bottom: 12px;
+}
+.card ul, .card ol { padding-left: 24px; }
+
+.info-table { width: 100%; border-collapse: collapse; }
+.info-table th, .info-table td {
+    text-align: left;
+    padding: 8px;
+    border-bottom: 1px solid #e3e3e3;
+}
+.info-table th { width: 30%; color: #1f4e79; }
+
+.skills { display: flex; flex-wrap: wrap; gap: 8px; }
+.tag {
+    background: #a7d6f6;
+    color: #1f4e79;
+    padding: 4px 14px;
+    border-radius: 999px;
+    font-weight: bold;
+}
+
+.center { text-align: center; margin: 24px 0; }
+.btn {
+    display: inline-block;
+    background: #2f75b5;
+    color: #fff;
+    border: none;
+    padding: 10px 26px;
+    border-radius: 6px;
+    font-size: 1rem;
+    text-decoration: none;
+    cursor: pointer;
+}
+.btn:hover { background: #1f4e79; }
+
+/* Form */
+.form-group { margin: 16px 0; }
+.form-group label { display: block; font-weight: bold; margin-bottom: 4px; }
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+.form-group input:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: #2f75b5;
+}
+.form-group .invalid { border-color: #d93025; background: #fff5f5; }
+.error { color: #d93025; display: block; min-height: 1.2em; }
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+}
